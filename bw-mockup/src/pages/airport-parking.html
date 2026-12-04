@@ -1,0 +1,87 @@
+<!-- page: parking | guest | Airport Parking near MSY | Best Western Plus New Orleans Airport Hotel | Airport parking at Best Western Plus New Orleans Airport Hotel in Kenner, near Louis Armstrong New Orleans International Airport. Call for rates and availability. -->
+<section class="page-head" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Home</a> / Airport Parking</p>
+    <h1 class="h-display" id="page-title">Airport parking near MSY</h1>
+    <p class="lede">Flying from Louis Armstrong New Orleans International Airport? Leave your car at the hotel. Call us for current rates, availability and terms.</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="tel:{{PHONE_TEL}}">Call {{PHONE_DISPLAY}}</a>
+      <a class="btn btn--line" href="#parking-inquiry">Send a parking inquiry</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-title">
+  <div class="wrap split split--wide-media">
+    <div class="photo" style="--ratio: 3 / 2" role="img" aria-label="Placeholder for the parking area photograph">
+      <p class="photo__label"><strong>Property photo pending</strong>Parking area</p>
+    </div>
+    <div>
+      <p class="eyebrow">Before you fly</p>
+      <h2 class="h-section" id="how-title">How it works</h2>
+      <ul class="band-list">
+        <li><strong>1. Call the front desk.</strong> Tell us your travel dates. We will confirm rates, availability and terms.</li>
+        <li><strong>2. Arrive and park.</strong> The front desk will tell you where to park and what to bring.</li>
+        <li><strong>3. Plan your trip to the terminal.</strong> Arrange your own transport between the hotel and the airport.</li>
+      </ul>
+      <p class="muted small">Airport parking is separate from the free parking included with hotel stays. Rates and terms are given by phone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--stone" id="parking-inquiry" aria-labelledby="pinq-title">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Inquiry</p>
+      <h2 class="h-section" id="pinq-title">Ask about airport parking</h2>
+      <p class="lede">Send your dates and the front desk will reply. For the fastest answer, call {{PHONE_DISPLAY}}.</p>
+      <div class="notice"><p>This is an inquiry only. It does not reserve a parking space.</p></div>
+    </div>
+    <form class="form form-card" data-mock-form novalidate aria-labelledby="pinq-title">
+      <div class="form__row form__row--2">
+        <div class="field">
+          <label for="p-name">Name <span class="req" aria-hidden="true">*</span></label>
+          <input id="p-name" name="name" autocomplete="name" required aria-describedby="p-name-error">
+          <span class="error" id="p-name-error" hidden>Enter your name.</span>
+        </div>
+        <div class="field">
+          <label for="p-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+          <input id="p-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="p-phone-error">
+          <span class="error" id="p-phone-error" hidden>Enter a phone number.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="p-email">Email</label>
+        <input id="p-email" name="email" type="email" autocomplete="email">
+      </div>
+      <div class="form__row form__row--2">
+        <div class="field">
+          <label for="p-from">Drop-off date</label>
+          <input id="p-from" name="from" type="date">
+        </div>
+        <div class="field">
+          <label for="p-to">Pick-up date</label>
+          <input id="p-to" name="to" type="date">
+        </div>
+      </div>
+      <div class="field">
+        <label for="p-notes">Anything else</label>
+        <textarea id="p-notes" name="notes"></textarea>
+      </div>
+      <button class="btn btn--primary" type="submit">Send inquiry</button>
+      <div class="form-status" role="status" tabindex="-1" hidden>
+        <strong>Prototype only.</strong> In this design submission the form does not send or store anything. In production, the front desk would reply by phone or email.
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="book-band" aria-labelledby="book-title">
+  <div class="wrap book-band__inner">
+    <div>
+      <h2 id="book-title">Staying the night before your flight?</h2>
+      <p>Book your room on bestwestern.com.</p>
+    </div>
+    <a class="btn btn--primary" href="{{BOOK_URL}}" target="_blank" rel="noopener">Book Now<span class="visually-hidden"> on bestwestern.com (opens in a new tab)</span></a>
+  </div>
+</section>

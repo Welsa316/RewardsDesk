@@ -1,0 +1,93 @@
+<!-- page: location | guest | Location & Contact | Best Western Plus New Orleans Airport Hotel | Address, phone, directions and nearby places for Best Western Plus New Orleans Airport Hotel, 189 West Airline Drive, Kenner, LA 70062. -->
+<section class="page-head" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Home</a> / Location &amp; Contact</p>
+    <h1 class="h-display" id="page-title">Location &amp; contact</h1>
+    <p class="lede">In Kenner, Louisiana, near Louis Armstrong New Orleans International Airport.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="find-title">
+  <div class="wrap split" style="align-items: start">
+    <div>
+      <h2 class="h-section" id="find-title">Find us</h2>
+      <address class="lede" style="font-style: normal; color: var(--ink)">
+        {{HOTEL_NAME}}<br>
+        {{ADDRESS_LINE}}<br>
+        {{ADDRESS_CITY}}
+      </address>
+      <p><strong>Phone:</strong> <a class="tnum" href="tel:{{PHONE_TEL}}">{{PHONE_DISPLAY}}</a></p>
+      <p class="small muted">For hearing or speech accessibility, dial 711 to use the Telecommunications Relay Service.</p>
+      <div class="btn-row" style="margin-top: 1.5rem">
+        <a class="btn btn--primary" href="{{DIRECTIONS_URL}}" target="_blank" rel="noopener">Get directions<span class="visually-hidden"> in Google Maps (opens in a new tab)</span></a>
+        <a class="btn btn--line" href="{{BOOK_URL}}" target="_blank" rel="noopener">Book Now<span class="visually-hidden"> on bestwestern.com (opens in a new tab)</span></a>
+      </div>
+    </div>
+    <div class="map-preview" role="img" aria-label="Map preview showing the hotel location on West Airline Drive in Kenner">
+      <span class="map-preview__pin">Best Western Plus</span>
+      <span class="map-preview__note">Map preview. Embedded map provider to be selected.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--stone" aria-labelledby="near-title">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Nearby</p>
+        <h2 class="h-section" id="near-title">Places nearby</h2>
+      </div>
+      <p class="lede">Check travel times for your route and time of day.</p>
+    </div>
+    <ul class="nearby nearby--cols">
+      <li><strong>Louis Armstrong New Orleans International Airport (MSY)</strong><span>Kenner</span></li>
+      <li><strong>Rivertown</strong><span>Historic district, Kenner</span></li>
+      <li><strong>Laketown and the Lake Pontchartrain lakefront</strong><span>Kenner</span></li>
+      <li><strong>Pontchartrain Center</strong><span>Events and exhibitions, Kenner</span></li>
+      <li><strong>Treasure Chest Casino</strong><span>Kenner</span></li>
+      <li><strong>Ochsner Medical Center – Kenner</strong><span>Kenner</span></li>
+      <li><strong>French Quarter</strong><span>New Orleans</span></li>
+      <li><strong>Caesars Superdome</strong><span>New Orleans</span></li>
+      <li><strong>Ernest N. Morial Convention Center</strong><span>New Orleans</span></li>
+      <li><strong>Port of New Orleans</strong><span>New Orleans</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="wrap split" style="align-items: start">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 class="h-section" id="contact-title">Send us a message</h2>
+      <p class="lede">Questions about your stay, the hotel or the area. For reservations, use bestwestern.com or call us.</p>
+      <div class="notice"><p>Please do not include payment card details in this form. The hotel will never ask for them here.</p></div>
+    </div>
+    <form class="form form-card" data-mock-form novalidate aria-labelledby="contact-title">
+      <div class="form__row form__row--2">
+        <div class="field">
+          <label for="c-name">Name <span class="req" aria-hidden="true">*</span></label>
+          <input id="c-name" name="name" autocomplete="name" required aria-describedby="c-name-error">
+          <span class="error" id="c-name-error" hidden>Enter your name.</span>
+        </div>
+        <div class="field">
+          <label for="c-email">Email <span class="req" aria-hidden="true">*</span></label>
+          <input id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="c-email-error">
+          <span class="error" id="c-email-error" hidden>Enter a valid email address.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="c-phone">Phone</label>
+        <input id="c-phone" name="phone" type="tel" autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="c-msg">Message <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="c-msg" name="message" required aria-describedby="c-msg-error"></textarea>
+        <span class="error" id="c-msg-error" hidden>Enter a message.</span>
+      </div>
+      <button class="btn btn--primary" type="submit">Send message</button>
+      <div class="form-status" role="status" tabindex="-1" hidden>
+        <strong>Prototype only.</strong> In this design submission the form does not send or store anything.
+      </div>
+    </form>
+  </div>
+</section>

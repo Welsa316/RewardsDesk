@@ -1,0 +1,38 @@
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <!-- Logo slot: upper-left on every page. Holds the official brand-approved
+         Best Western Plus logo file once BWH supplies it; the mark is not redrawn here. -->
+    <a class="logo-slot" href="/" aria-label="Best Western Plus New Orleans Airport Hotel, home">
+      <span class="logo-slot__mark" aria-hidden="true">
+        <span class="logo-slot__name">Best Western Plus</span>
+        <span class="logo-slot__note">Official logo file</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/rooms.html" data-nav="rooms">Rooms</a></li>
+        <li><a href="/amenities.html" data-nav="amenities">Amenities</a></li>
+        <li><a href="/corporate-crew.html" data-nav="corporate">Corporate &amp; Crew</a></li>
+        <li><a href="/airport-parking.html" data-nav="parking">Airport Parking</a></li>
+        <li><a href="/location.html" data-nav="location">Location &amp; Contact</a></li>
+      </ul>
+      <div class="primary-nav__mobile-extra">
+        <a class="btn btn--line" href="tel:{{PHONE_TEL}}">Call {{PHONE_DISPLAY}}</a>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:{{PHONE_TEL}}">
+        <span class="visually-hidden">Call the hotel at </span>{{PHONE_DISPLAY}}
+      </a>
+      <a class="btn btn--primary btn--sm" href="{{BOOK_URL}}" target="_blank" rel="noopener">
+        Book Now<span class="visually-hidden"> on bestwestern.com (opens in a new tab)</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+        <span class="menu-toggle__label">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>

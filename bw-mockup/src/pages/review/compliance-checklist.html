@@ -1,0 +1,119 @@
+<!-- page: review-checklist | review | Compliance Checklist: Property #19119 Website Submission | Brand compliance checklist mapping the prototype against page 18 of the Master Brand Digital Guidelines. -->
+<h1>Brand compliance checklist</h1>
+<p class="lede">Each requirement for an Individual Property Website (Not Brand-Managed), mapped to where the prototype addresses it. Where a requirement depends on an asset or decision from BWH, it is marked pending. It is not assumed compliant.</p>
+
+<p class="small muted">Requirement wording is taken from the property's summary of page 18 of the March 2024 Master Brand Digital Guidelines. Please confirm against the source document. Status key:
+  <span class="status status--met">Met in prototype</span>
+  <span class="status status--partial">Partly met: needs confirmation</span>
+  <span class="status status--pending">Pending BWH input</span></p>
+
+<h2>Page 18 requirements</h2>
+<div class="doc-table-wrap">
+  <table class="doc-table">
+    <thead>
+      <tr><th scope="col">Requirement</th><th scope="col">Where in the prototype</th><th scope="col">Status</th><th scope="col">Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Official, brand-approved Best Western Plus logo in the upper-left corner of every page</td>
+        <td>Shared header on all 7 guest pages: logo position reserved at the upper left, linking home</td>
+        <td><span class="status status--pending">Pending BWH input</span></td>
+        <td>The position is fixed. The official logo file has not been supplied, so a labelled placeholder holds its place. The mark has not been redrawn or approximated. Clear space and minimum size will follow the logo usage specifications once received.</td>
+      </tr>
+      <tr>
+        <td>Navigation bar within the upper quarter of every page, above primary content and booking modules</td>
+        <td>Shared header: navigation sits directly below the top of the page, above all content and every Book Now module. On mobile it collapses to a labelled Menu button in the same header row.</td>
+        <td><span class="status status--met">Met in prototype</span></td>
+        <td>Measured: the header ends about 115px from the top on desktop (1440 × 900) and 121px on mobile (375 × 812), well inside the top quarter (224px and 203px), including the reviewer-only prototype bar. The header stays at the top while scrolling.</td>
+      </tr>
+      <tr>
+        <td>Navigation typeface approved under the Digital Brand Guidelines</td>
+        <td>Navigation font set by one variable (<code>--font-nav</code>) so the approved face can be dropped in</td>
+        <td><span class="status status--pending">Pending BWH input</span></td>
+        <td><strong>Placeholder:</strong> the navigation currently uses the device's system sans-serif. The approved font files and specifications are needed.</td>
+      </tr>
+      <tr>
+        <td>Typography outside the navigation may be determined independently</td>
+        <td>Body and headings use their own variable (<code>--font-body</code>)</td>
+        <td><span class="status status--met">Met in prototype</span></td>
+        <td>Kept separate from the navigation font so the approved navigation face does not have to carry the whole site.</td>
+      </tr>
+      <tr>
+        <td>Property telephone number and accessible contact information</td>
+        <td>Header (desktop) and menu (mobile), hero Call Hotel button, footer on every page, Location &amp; Contact page with address, phone, 711 relay note and contact form</td>
+        <td><span class="status status--partial">Partly met: needs confirmation</span></td>
+        <td>Phone numbers are tap-to-call links. {{PHONE_DISPLAY}} matches the bestwestern.com listing and the property's existing materials. The property will reconfirm it before launch.</td>
+      </tr>
+      <tr>
+        <td>Link to https://www.bestwesternrewards.com</td>
+        <td>Footer on every page; Rewards section on Home</td>
+        <td><span class="status status--met">Met in prototype</span></td>
+        <td>Plain link, opens in a new tab.</td>
+      </tr>
+      <tr>
+        <td>Separate link to https://www.bestwestern.com</td>
+        <td>Footer on every page; Rewards section on Home</td>
+        <td><span class="status status--met">Met in prototype</span></td>
+        <td>Kept separate from the reservation link.</td>
+      </tr>
+      <tr>
+        <td>All room reservation CTAs direct guests to the official Best Western reservation platform</td>
+        <td>Every Book Now and "Book a …" button (header, Home, Rooms, Amenities, Parking, Location, footer)</td>
+        <td><span class="status status--partial">Partly met: needs confirmation</span></td>
+        <td>All link to <code>{{BOOK_URL}}</code>. The production deep-link format and SSOB code are pending from BWH.</td>
+      </tr>
+      <tr>
+        <td>No independent or third-party reservation engine</td>
+        <td>Whole site</td>
+        <td><span class="status status--met">Met in prototype</span></td>
+        <td>No booking widgets, date pickers for rooms, or engine scripts.</td>
+      </tr>
+      <tr>
+        <td>No independent processing of reservations, availability, room payments or card information</td>
+        <td>Whole site; inquiry forms</td>
+        <td><span class="status status--met">Met in prototype</span></td>
+        <td>No rates, availability or inventory are shown. The group inquiry form says it is not a reservation. The contact form asks guests not to send card details. The prototype forms do not submit.</td>
+      </tr>
+      <tr>
+        <td>Production domain complies with Best Western's domain name policy</td>
+        <td>Not applicable to the prototype</td>
+        <td><span class="status status--pending">Pending BWH input</span></td>
+        <td>No domain has been selected or assumed approved. The prototype's temporary hosting address is not a proposed domain.</td>
+      </tr>
+      <tr>
+        <td>Mandatory legal disclaimer in the footer of every page, using the specified wording</td>
+        <td>Footer on all 7 guest pages</td>
+        <td><span class="status status--partial">Partly met: needs confirmation</span></td>
+        <td>Reproduced exactly as provided: "{{DISCLAIMER}}" Please confirm (1) the copyright year (2024 as written; not changed) and (2) the "BWHS℠ Hotels" designation, against the source document.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Content safeguards from the property brief</h2>
+<div class="doc-table-wrap">
+  <table class="doc-table">
+    <thead>
+      <tr><th scope="col">Safeguard</th><th scope="col">How the prototype handles it</th><th scope="col">Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Only confirmed amenities advertised</td><td>Breakfast, Wi-Fi, free parking, airport parking, in-room microwave and in-room refrigerator. No other amenities are listed.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+      <tr><td>No airport shuttle, truck parking or RV parking</td><td>None are mentioned. The airport parking page tells guests to arrange their own transport to the terminal.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+      <tr><td>Airport parking not implied complimentary; no invented prices or policies</td><td>Described as separate from the free guest parking, with rates and terms given by phone.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+      <tr><td>No fabricated availability, rates or inventory</td><td>None shown anywhere.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+      <tr><td>No invented distances, partnerships, contracted rates or specialized amenities</td><td>Nearby places and work areas are listed by name only, with no distances or drive times.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+      <tr><td>Real property photography; temporary imagery identified</td><td>No photography is used yet. Every image position is labelled "Property photo pending".</td><td><span class="status status--pending">Pending property photography</span></td></tr>
+      <tr><td>Room categories subject to verification</td><td>King Room and Two Queen Room are shown; see Items for confirmation.</td><td><span class="status status--partial">Partly met: needs confirmation</span></td></tr>
+      <tr><td>No analytics or tags in the prototype</td><td>None installed. No cookies set; no third-party requests.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Accessibility notes (prototype)</h2>
+<ul>
+  <li>Skip link, visible focus outlines, landmark regions and one H1 per page</li>
+  <li>Text and button colors chosen for WCAG 2.1 AA contrast; to be rechecked once official colors are supplied</li>
+  <li>Form fields have visible labels, and errors are announced and move focus to the first problem</li>
+  <li>Tap targets at least 44px on mobile; no hover-only controls; reduced-motion respected</li>
+  <li>Links that open a new tab say so to screen readers</li>
+</ul>

@@ -1,0 +1,110 @@
+<!-- page: review-flow | review | Reservation Flow: Property #19119 Website Submission | Proposed reservation journey from the independent property website to the official Best Western booking platform. -->
+<h1>Proposed reservation flow</h1>
+<p class="lede">All reservations are completed on Best Western's official platform. The independent website only informs guests and sends them there.</p>
+
+<ol class="flow">
+  <li>
+    <div class="flow__screen" aria-hidden="true">
+      <span class="flow__url">[proposed domain, pending]</span>
+      <span class="flow__bar flow__bar--logo"></span>
+      <span class="flow__bar flow__bar--hero"></span>
+      <span class="flow__bar flow__bar--btn"></span>
+    </div>
+    <div class="flow__body">
+      <h3>Visitor arrives</h3>
+      <p>From search, a campaign link or a direct visit, the guest lands on the independent website's home page.</p>
+      <p class="flow__owner">Independent website</p>
+    </div>
+  </li>
+  <li>
+    <div class="flow__screen" aria-hidden="true">
+      <span class="flow__url">/rooms</span>
+      <span class="flow__bar flow__bar--logo"></span>
+      <span class="flow__bar flow__bar--hero" style="flex: .6"></span>
+      <span class="flow__bar" style="width: 70%"></span>
+      <span class="flow__bar flow__bar--btn"></span>
+    </div>
+    <div class="flow__body">
+      <h3>Explores rooms</h3>
+      <p>Reviews room types, amenities, parking and location. No rates, availability or inventory are shown.</p>
+      <p class="flow__owner">Independent website</p>
+    </div>
+  </li>
+  <li>
+    <div class="flow__screen" aria-hidden="true">
+      <span class="flow__url">Book Now</span>
+      <span class="flow__bar flow__bar--logo"></span>
+      <span class="flow__bar" style="width: 60%"></span>
+      <span class="flow__bar flow__bar--btn" style="width: 70%; height: 22px"></span>
+    </div>
+    <div class="flow__body">
+      <h3>Selects Book Now</h3>
+      <p>Every reservation button is a plain link to the hotel's page on bestwestern.com. There is no booking widget or third-party engine.</p>
+      <p class="flow__owner">Independent website</p>
+    </div>
+  </li>
+  <li class="is-bw">
+    <div class="flow__screen" aria-hidden="true">
+      <span class="flow__url">bestwestern.com/…19119…</span>
+      <span class="flow__bar flow__bar--bw"></span>
+      <span class="flow__bar flow__bar--hero"></span>
+      <span class="flow__bar" style="width: 50%"></span>
+    </div>
+    <div class="flow__body">
+      <h3>Redirects to Best Western</h3>
+      <p>The guest arrives on the official property page, where Best Western shows dates, availability and rates.</p>
+      <p class="flow__owner">bestwestern.com</p>
+    </div>
+  </li>
+  <li class="is-bw">
+    <div class="flow__screen" aria-hidden="true">
+      <span class="flow__url">bestwestern.com</span>
+      <span class="flow__bar flow__bar--bw"></span>
+      <span class="flow__bar" style="width: 80%"></span>
+      <span class="flow__bar" style="width: 65%"></span>
+      <span class="flow__bar flow__bar--btn"></span>
+    </div>
+    <div class="flow__body">
+      <h3>Completes reservation</h3>
+      <p>Room selection, guest details, payment and confirmation all happen on Best Western's platform.</p>
+      <p class="flow__owner">bestwestern.com</p>
+    </div>
+  </li>
+</ol>
+
+<h2>Try it in the prototype</h2>
+<p>Open the <a href="/rooms.html">Rooms page</a> and select any Book Now button. It opens the hotel's official page in a new tab:</p>
+<p><code>{{BOOK_URL}}</code></p>
+
+<h2>Booking link format</h2>
+<h3>Prototype (current)</h3>
+<p><code>{{BOOK_URL}}</code></p>
+<p>This is the public bestwestern.com property page for #{{PROPERTY_ID}}. It carries no attribution parameter.</p>
+<h3>Production (after review)</h3>
+<p><code>[booking URL format confirmed by BWH] + [SSOB code supplied by BWH Digital Marketing]</code></p>
+<p>No SSOB code has been created or assumed. Once BWH supplies the code and the approved deep-link format, it will be applied in one place in the site's configuration, so every reservation link uses it. Reservation tracking is <strong>not</strong> established in this prototype.</p>
+
+<h2>Tracking boundary (future, not implemented)</h2>
+<div class="boundary">
+  <div>
+    <h3>On the independent website only</h3>
+    <p class="small muted">As confirmed permissible by BWH Digital Marketing</p>
+    <ul>
+      <li>Google Analytics 4</li>
+      <li>Google Tag Manager</li>
+      <li>Google Ads conversion tracking</li>
+      <li>UTM parameters on inbound campaign links</li>
+      <li>Other independently managed marketing technologies</li>
+      <li>SSOB-based reservation attribution on outbound booking links</li>
+    </ul>
+  </div>
+  <div>
+    <h3>On Best Western's reservation platform</h3>
+    <ul>
+      <li>No tags, pixels or scripts are installed or requested</li>
+      <li>Reservation attribution relies only on the BWH-supplied SSOB code</li>
+      <li>Payment and card data are handled only by Best Western</li>
+    </ul>
+  </div>
+</div>
+<p class="small muted" style="margin-top: 1rem">None of these technologies are installed in the prototype. A consent mechanism and the final privacy policy will be completed before any are added.</p>

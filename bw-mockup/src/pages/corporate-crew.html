@@ -1,0 +1,118 @@
+<!-- page: corporate | guest | Corporate & Crew Lodging | Best Western Plus New Orleans Airport Hotel | Lodging for corporate travelers, contractors, construction and maritime crews, and groups in Kenner, LA. Send a group lodging inquiry. -->
+<section class="page-head" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Home</a> / Corporate &amp; Crew Lodging</p>
+    <h1 class="h-display" id="page-title">Corporate &amp; crew lodging</h1>
+    <p class="lede">A hotel by the airport, with access to the region's business, port and industrial areas. Breakfast, Wi-Fi and parking are included, and every room has a microwave and refrigerator.</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="#inquiry">Send a group inquiry</a>
+      <a class="btn btn--line" href="tel:{{PHONE_TEL}}">Call {{PHONE_DISPLAY}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow">Who we host</p>
+        <h2 class="h-section" id="who-title">Built around the working week</h2>
+      </div>
+      <p class="lede">Business travelers, crews and project teams with work in the greater New Orleans area.</p>
+    </div>
+    <ul class="audience">
+      <li><h3>Corporate travelers</h3><p>Close to the airport for short trips, with breakfast and Wi-Fi included.</p></li>
+      <li><h3>Industrial &amp; refinery contractors</h3><p>A place to stay for work at plants and facilities along the Mississippi River.</p></li>
+      <li><h3>Construction crews</h3><p>Free parking and an in-room fridge and microwave for crews on long jobs.</p></li>
+      <li><h3>Maritime &amp; shipping personnel</h3><p>For crews joining or leaving vessels on the lower Mississippi and the Port of New Orleans.</p></li>
+      <li><h3>Extended-stay business travelers</h3><p>An in-room fridge and microwave make longer stays easier.</p></li>
+      <li><h3>Group lodging coordinators</h3><p>Booking several rooms? Send one inquiry for the whole group and we will reply.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--navy on-dark" aria-labelledby="area-title">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Getting to work</p>
+      <h2 class="h-section" id="area-title">On Airline Drive in Kenner</h2>
+      <p class="lede">The hotel is in Kenner, near Louis Armstrong New Orleans International Airport. From here guests travel on to work sites across the metro area and the river parishes.</p>
+      <ul class="band-list">
+        <li>Louis Armstrong New Orleans International Airport (MSY)</li>
+        <li>River Parishes industrial corridor (St. Charles and St. John the Baptist)</li>
+        <li>Port of New Orleans</li>
+        <li>Elmwood and Harahan business districts</li>
+        <li>Downtown New Orleans and the Central Business District</li>
+      </ul>
+      <p class="small" style="color: #c3cdda">Check travel times for your own route and time of day.</p>
+    </div>
+    <div class="photo" role="img" aria-label="Placeholder for the hotel exterior photograph">
+      <p class="photo__label"><strong>Property photo pending</strong>Hotel exterior</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--stone" id="inquiry" aria-labelledby="inq-title">
+  <div class="wrap split" style="align-items: start">
+    <div>
+      <p class="eyebrow">Group &amp; corporate inquiry</p>
+      <h2 class="h-section" id="inq-title">Tell us about your stay</h2>
+      <p class="lede">Send your dates and number of rooms. Our team will reply to discuss your stay.</p>
+      <div class="notice">
+        <p><strong>This is an inquiry, not a reservation.</strong> Sending this form does not confirm availability, hold rooms or set a rate. Rooms are reserved only on bestwestern.com or with the hotel directly.</p>
+      </div>
+      <p style="margin-top: 1.5rem">Prefer to talk? Call <a href="tel:{{PHONE_TEL}}">{{PHONE_DISPLAY}}</a>.</p>
+    </div>
+
+    <form class="form form-card" data-mock-form novalidate aria-labelledby="inq-title">
+      <div class="form__row form__row--2">
+        <div class="field">
+          <label for="g-name">Contact name <span class="req" aria-hidden="true">*</span></label>
+          <input id="g-name" name="name" autocomplete="name" required aria-describedby="g-name-error">
+          <span class="error" id="g-name-error" hidden>Enter a contact name.</span>
+        </div>
+        <div class="field">
+          <label for="g-company">Company name <span class="req" aria-hidden="true">*</span></label>
+          <input id="g-company" name="company" autocomplete="organization" required aria-describedby="g-company-error">
+          <span class="error" id="g-company-error" hidden>Enter a company name.</span>
+        </div>
+      </div>
+      <div class="form__row form__row--2">
+        <div class="field">
+          <label for="g-email">Email address <span class="req" aria-hidden="true">*</span></label>
+          <input id="g-email" name="email" type="email" autocomplete="email" required aria-describedby="g-email-error">
+          <span class="error" id="g-email-error" hidden>Enter a valid email address.</span>
+        </div>
+        <div class="field">
+          <label for="g-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+          <input id="g-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="g-phone-error">
+          <span class="error" id="g-phone-error" hidden>Enter a phone number.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="g-rooms">Estimated number of rooms <span class="req" aria-hidden="true">*</span></label>
+        <input id="g-rooms" name="rooms" type="number" inputmode="numeric" min="1" required aria-describedby="g-rooms-error" style="max-width: 12rem">
+        <span class="error" id="g-rooms-error" hidden>Enter the number of rooms.</span>
+      </div>
+      <div class="form__row form__row--2">
+        <div class="field">
+          <label for="g-arrive">Anticipated arrival</label>
+          <input id="g-arrive" name="arrival" type="date">
+        </div>
+        <div class="field">
+          <label for="g-depart">Anticipated departure</label>
+          <input id="g-depart" name="departure" type="date">
+        </div>
+      </div>
+      <div class="field">
+        <label for="g-notes">Additional requirements</label>
+        <span class="hint" id="g-notes-hint">For example: room mix or billing arrangements.</span>
+        <textarea id="g-notes" name="notes" aria-describedby="g-notes-hint"></textarea>
+      </div>
+      <button class="btn btn--primary" type="submit">Send inquiry</button>
+      <div class="form-status" role="status" tabindex="-1" hidden>
+        <strong>Prototype only.</strong> In this design submission the form does not send or store anything. In production, the hotel would reply to discuss availability. This is not a reservation.
+      </div>
+    </form>
+  </div>
+</section>
