@@ -505,5 +505,5 @@ main:focus { outline: none; }
 .hero-home__pano .photo__fill { transform: scale(var(--pano-scale, 1)); transform-origin: 50% 40%; }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-delay: 0s !important; }
+  *, *::before, *::after { transition-duration: .01ms !important; transition-delay: 0s !important; animation-duration: .01ms !important; animation-delay: 0s !important; }
 }

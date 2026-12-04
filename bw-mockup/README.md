@@ -42,3 +42,18 @@ forms don't submit. No analytics, tags, cookies or third-party embeds (web fonts
 code. Book Now links go straight to the property's page on bestwestern.com.
 When BWH supplies the SSOB code and link format, change `BOOK_URL` in
 `build.mjs`.
+
+## Handoff PDF for BWH
+
+`handoff/make-handoff.cjs` captures desktop and mobile screenshots of every
+page from the running preview, then writes
+`handoff/BWP-19119-Website-Design-Submission.pdf`, a cover summary followed by
+the screenshots. Generated files are not committed.
+
+```bash
+npm run preview   # in one terminal
+PROTOTYPE_URL=https://your-deployment.vercel.app node handoff/make-handoff.cjs
+```
+
+It needs `playwright-core` and a local Chrome. If `playwright-core` isn't
+installed here, set `PLAYWRIGHT_CORE` to the path of an installed copy.
