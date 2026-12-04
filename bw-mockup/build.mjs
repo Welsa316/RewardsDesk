@@ -81,7 +81,20 @@ for (const file of pages) {
     BODY: raw.slice(head[0].length),
   };
   // Two passes: the partials and body carry tokens of their own.
-  const html = fill(fill(layout, vars), vars).replace(/ data-nav="[a-z-]+"/g, '');
+  let html = fill(fill(layout, vars), vars).replace(/ data-nav="[a-z-]+"/g, '');
+
+  // Headline words wrapped at build time for the masked entrance, so nothing
+  // is split at runtime and there is no reflow between paint and animation.
+  html = html.replace(/<h1([^>]*) data-split>([\s\S]*?)<\/h1>/g, (m, attrs, text) => {
+    let i = 0;
+    const words = text.trim().split(/\s+/).map(
+      (w) => `<span class="w"><span style="--i:${i++}">${w}</span></span>`,
+    );
+    return `<h1${attrs.replace(/class="/, 'class="split-words ')}>${words.join(' ')}</h1>`;
+  });
+
+  // Every photo slot gets an inner fill layer the motion code can move.
+  html = html.replace(/(<div class="photo"[^>]*>)/g, '$1<span class="photo__fill" aria-hidden="true"></span>');
 
   const dest = join(out, relative(join(src, 'pages'), file));
   mkdirSync(dirname(dest), { recursive: true });

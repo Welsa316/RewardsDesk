@@ -1,77 +1,70 @@
 <!-- page: home | guest | Best Western Plus New Orleans Airport Hotel, Kenner, LA | Hotel in Kenner, Louisiana near Louis Armstrong New Orleans International Airport, with complimentary breakfast, Wi-Fi and parking. -->
-<section class="hero" aria-labelledby="hero-title">
-  <div class="wrap hero__grid">
-    <div class="hero__copy">
-      <p class="eyebrow">Kenner, Louisiana · Near MSY Airport</p>
-      <h1 class="h-display" id="hero-title">Best Western Plus New Orleans Airport Hotel</h1>
-      <p class="hero__place">{{ADDRESS_LINE}}, {{ADDRESS_CITY}}</p>
+<section class="hero-home" aria-labelledby="hero-title">
+  <div class="wrap">
+    <p class="hero-home__kicker">Kenner, Louisiana, near Louis Armstrong New Orleans International Airport</p>
+    <h1 class="h-display" id="hero-title" data-split>Best Western Plus New Orleans Airport Hotel</h1>
+    <div class="hero-home__meta">
+      <address>{{ADDRESS_LINE}}<br>{{ADDRESS_CITY}}</address>
+      <p style="margin: 0">Front desk<br><a href="tel:{{PHONE_TEL}}">{{PHONE_DISPLAY}}</a></p>
       <div class="btn-row">
         <a class="btn btn--primary" href="{{BOOK_URL}}" target="_blank" rel="noopener">Book Now<span class="visually-hidden"> on bestwestern.com (opens in a new tab)</span></a>
-        <a class="btn btn--line" href="tel:{{PHONE_TEL}}">Call Hotel <span class="tnum">{{PHONE_DISPLAY}}</span></a>
+        <a class="btn btn--line" href="tel:{{PHONE_TEL}}">Call Hotel</a>
       </div>
     </div>
-    <div class="hero__photo">
-      <div class="photo" role="img" aria-label="Placeholder for the hotel exterior photograph">
-        <p class="photo__label"><strong>Property photo pending</strong>Hotel exterior and entrance</p>
-      </div>
+  </div>
+  <div class="hero-home__pano">
+    <div class="photo" role="img" aria-label="Placeholder for the hotel exterior photograph">
+      <p class="photo__label"><strong>Property photo pending</strong>Hotel exterior and entrance</p>
     </div>
   </div>
 </section>
 
-<section class="facts" aria-label="Included with your stay">
+<section class="glance" aria-label="At a glance">
   <div class="wrap">
-    <ul>
-      <li>Complimentary breakfast</li>
-      <li>Complimentary Wi-Fi</li>
-      <li>Free parking</li>
-      <li>Microwave and refrigerator in room</li>
-    </ul>
+    <dl class="glance__grid">
+      <div><dt>Included with every stay</dt><dd>Breakfast, Wi-Fi and parking</dd></div>
+      <div><dt>In every room</dt><dd>Microwave and refrigerator</dd></div>
+      <div><dt>Nearest airport</dt><dd>Louis Armstrong New Orleans International (MSY)</dd></div>
+      <div><dt>Reservations</dt><dd>Made on bestwestern.com</dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="section" aria-labelledby="intro-title">
-  <div class="wrap split split--wide-media">
-    <div class="photo" style="--ratio: 5 / 4" role="img" aria-label="Placeholder for the lobby photograph">
-      <p class="photo__label"><strong>Property photo pending</strong>Lobby and front desk</p>
-    </div>
+  <div class="wrap intro__grid">
     <div>
-      <p class="eyebrow">Welcome</p>
-      <h2 class="h-section" id="intro-title">A practical base by the airport, with New Orleans down the road</h2>
-      <p class="lede">We are in Kenner, close to Louis Armstrong New Orleans International Airport. Guests use us for early flights, late arrivals, work on the river and weekends in the city.</p>
-      <p>Every stay includes breakfast, Wi-Fi and parking. Each room has a microwave and refrigerator, which helps on longer visits.</p>
-      <a href="/amenities.html">See all amenities</a>
+      <h2 class="visually-hidden" id="intro-title">About the hotel</h2>
+      <p class="statement">A practical place to stay by the airport. Breakfast is ready in the morning, your car is parked outside, and New Orleans is down the road.</p>
+    </div>
+    <div class="intro__body">
+      <p>Guests stay with us for early flights and late arrivals, for work across the metro area and on the river, and for weekends in the city. Each room has a microwave and refrigerator, which helps on longer visits.</p>
+      <a class="link" href="/amenities.html">Amenities</a>
     </div>
   </div>
 </section>
 
-<section class="section section--stone" aria-labelledby="amenities-title">
+<section class="section section--stone" aria-labelledby="included-title">
   <div class="wrap">
-    <div class="section-head section-head--split">
-      <div>
-        <p class="eyebrow">Amenities</p>
-        <h2 class="h-section" id="amenities-title">What every stay includes</h2>
-      </div>
-      <p class="lede">The basics business and leisure guests ask about first.</p>
+    <div class="section-top">
+      <h2 class="h-section" id="included-title">Included, and on site</h2>
+      <a class="link" href="/amenities.html">All amenities</a>
     </div>
-    <ul class="amenity-list amenity-list--3">
-      <li><span class="num">01</span><div><h3>Complimentary breakfast</h3><p>Served each morning for registered guests.</p></div></li>
-      <li><span class="num">02</span><div><h3>Complimentary Wi-Fi</h3><p>Available to guests throughout the stay.</p></div></li>
-      <li><span class="num">03</span><div><h3>Free parking</h3><p>On-site parking for hotel guests.</p></div></li>
-      <li><span class="num">04</span><div><h3>Airport parking</h3><p>Leave your car with us while you fly. Call for details.</p></div></li>
-      <li><span class="num">05</span><div><h3>In-room microwave</h3><p>In every guest room.</p></div></li>
-      <li><span class="num">06</span><div><h3>In-room refrigerator</h3><p>In every guest room.</p></div></li>
+    <ul class="included included--2">
+      <li><span class="included__name">Breakfast</span><span class="included__note">Complimentary, each morning for registered guests</span></li>
+      <li><span class="included__name">Wi-Fi</span><span class="included__note">Complimentary, throughout your stay</span></li>
+      <li><span class="included__name">Parking</span><span class="included__note">Free on-site parking for hotel guests</span></li>
+      <li><span class="included__name">Airport parking</span><span class="included__note">Available for travelers flying from MSY. Call for details.</span></li>
+      <li><span class="included__name">Microwave</span><span class="included__note">In every guest room</span></li>
+      <li><span class="included__name">Refrigerator</span><span class="included__note">In every guest room</span></li>
     </ul>
   </div>
 </section>
 
 <section class="section" aria-labelledby="rooms-title">
   <div class="wrap">
-    <div class="section-head section-head--split">
-      <div>
-        <p class="eyebrow">Rooms</p>
-        <h2 class="h-section" id="rooms-title">Guest rooms</h2>
-      </div>
-      <p class="lede">Rooms with king or queen beds. See current availability and rates on bestwestern.com.</p>
+    <div class="section-top">
+      <h2 class="h-section" id="rooms-title">Guest rooms</h2>
+      <a class="link" href="/rooms.html">Rooms &amp; accommodations</a>
     </div>
     <div class="rooms-grid">
       <article class="room-card">
@@ -80,95 +73,85 @@
         </div>
         <h3>King Room</h3>
         <p>One king bed, with a microwave and refrigerator.</p>
-        <a href="/rooms.html#king">Room details</a>
+        <a class="link" href="/rooms.html#king">Room details</a>
       </article>
       <article class="room-card">
         <div class="photo" role="img" aria-label="Placeholder for the two queen room photograph">
           <p class="photo__label"><strong>Property photo pending</strong>Two queen room</p>
         </div>
         <h3>Two Queen Room</h3>
-        <p>Two queen beds for families and colleagues traveling together, with a microwave and refrigerator.</p>
-        <a href="/rooms.html#queen">Room details</a>
+        <p>Two queen beds for families and colleagues traveling together.</p>
+        <a class="link" href="/rooms.html#queen">Room details</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section section--navy on-dark" aria-labelledby="parking-title">
-  <div class="wrap split">
-    <div>
-      <p class="eyebrow">Airport parking</p>
-      <h2 class="h-section" id="parking-title">Flying out of MSY? Park with us.</h2>
-      <p class="lede">The hotel offers airport parking for travelers flying from Louis Armstrong New Orleans International Airport.</p>
-      <p>Call the front desk for current rates, availability and terms.</p>
+<section class="section section--dark on-dark" aria-label="Airport parking and crew lodging">
+  <div class="wrap duo">
+    <article aria-labelledby="parking-title">
+      <div class="photo" role="img" aria-label="Placeholder for the parking area photograph">
+        <p class="photo__label"><strong>Property photo pending</strong>Parking area</p>
+      </div>
+      <h2 class="h-section" id="parking-title">Flying out of MSY</h2>
+      <p>Leave your car at the hotel while you travel. Call the front desk for current rates, availability and terms.</p>
       <div class="btn-row">
         <a class="btn btn--primary" href="tel:{{PHONE_TEL}}">Call about parking</a>
-        <a class="btn btn--line" href="/airport-parking.html">Airport parking details</a>
+        <a class="link" href="/airport-parking.html">Airport parking</a>
       </div>
-    </div>
-    <div class="photo" role="img" aria-label="Placeholder for the parking area photograph">
-      <p class="photo__label"><strong>Property photo pending</strong>Parking area</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="crew-title">
-  <div class="wrap split split--reverse">
-    <div class="photo" role="img" aria-label="Placeholder for a guest room photograph">
-      <p class="photo__label"><strong>Property photo pending</strong>Guest room</p>
-    </div>
-    <div>
-      <p class="eyebrow">Corporate &amp; crew lodging</p>
-      <h2 class="h-section" id="crew-title">Rooms for crews, contractors and teams</h2>
-      <p class="lede">Our rooms suit corporate travelers and work crews in the New Orleans metro area, on short trips or longer project stays.</p>
-      <p>If you are booking several rooms, send our team an inquiry. We will reply about your dates.</p>
+    </article>
+    <article aria-labelledby="crew-title">
+      <div class="photo" role="img" aria-label="Placeholder for a guest room photograph">
+        <p class="photo__label"><strong>Property photo pending</strong>Guest room</p>
+      </div>
+      <h2 class="h-section" id="crew-title">Here for work</h2>
+      <p>Rooms for corporate travelers, contractors and crews working across the New Orleans area. Booking for a group? Send one inquiry and we will reply about your dates.</p>
       <div class="btn-row">
-        <a class="btn btn--primary" href="/corporate-crew.html#inquiry">Send a group inquiry</a>
-        <a class="btn btn--line" href="/corporate-crew.html">Corporate &amp; crew lodging</a>
+        <a class="btn btn--line" href="/corporate-crew.html#inquiry">Send a group inquiry</a>
+        <a class="link" href="/corporate-crew.html">Corporate &amp; crew lodging</a>
       </div>
-    </div>
+    </article>
   </div>
 </section>
 
-<section class="section section--stone" aria-labelledby="location-title">
-  <div class="wrap split">
-    <div>
-      <p class="eyebrow">Location</p>
-      <h2 class="h-section" id="location-title">In Kenner, near the airport</h2>
-      <address class="lede" style="font-style: normal">{{ADDRESS_LINE}}<br>{{ADDRESS_CITY}}</address>
-      <ul class="nearby">
-        <li><strong>Louis Armstrong New Orleans International Airport (MSY)</strong><span>Kenner</span></li>
-        <li><strong>Rivertown and Laketown</strong><span>Kenner</span></li>
-        <li><strong>French Quarter and downtown New Orleans</strong><span>New Orleans</span></li>
-      </ul>
-      <p style="margin-top: 1.5rem"><a href="/location.html">Location, directions and contact</a></p>
-    </div>
+<section class="section" aria-labelledby="location-title">
+  <div class="wrap split" style="align-items: start">
     <div class="map-preview" role="img" aria-label="Map preview showing the hotel location in Kenner">
       <span class="map-preview__pin">Best Western Plus</span>
       <span class="map-preview__note">Map preview. Embedded map to be selected.</span>
     </div>
-  </div>
-</section>
-
-<section class="section section--navy on-dark" aria-labelledby="rewards-title">
-  <div class="wrap rewards">
     <div>
-      <p class="eyebrow">Best Western Rewards</p>
-      <h2 class="h-section" id="rewards-title">Earn points when you stay with us</h2>
-      <p class="lede">Best Western Rewards members earn points on qualifying stays at this hotel and at Best Western hotels worldwide. Joining is free.</p>
-    </div>
-    <div class="rewards__links">
-      <a class="btn btn--primary" href="{{REWARDS_URL}}" target="_blank" rel="noopener">Join or sign in at bestwesternrewards.com<span class="visually-hidden"> (opens in a new tab)</span></a>
-      <a class="btn btn--line" href="{{BRAND_URL}}" target="_blank" rel="noopener">Visit bestwestern.com<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <h2 class="h-section" id="location-title">Where we are</h2>
+      <p class="lede">On West Airline Drive in Kenner. The airport and the lakefront are close by, and the city is a drive east.</p>
+      <ul class="nearby">
+        <li><strong>Louis Armstrong New Orleans International Airport</strong><span>Kenner</span></li>
+        <li><strong>Rivertown and Laketown</strong><span>Kenner</span></li>
+        <li><strong>French Quarter</strong><span>New Orleans</span></li>
+        <li><strong>Caesars Superdome</strong><span>New Orleans</span></li>
+      </ul>
+      <p style="margin-top: 1.75rem"><a class="link" href="/location.html">Directions and contact</a></p>
     </div>
   </div>
 </section>
 
-<section class="book-band" aria-labelledby="book-title">
-  <div class="wrap book-band__inner">
+<section class="rewards-strip" aria-labelledby="rewards-title">
+  <div class="wrap rewards-strip__inner">
     <div>
-      <h2 id="book-title">Ready to book?</h2>
-      <p>Reservations are made on bestwestern.com, Best Western's official booking site.</p>
+      <h2 class="rewards-strip__title" id="rewards-title">Best Western Rewards</h2>
+      <p class="muted">Members earn points on qualifying stays here and at Best Western hotels worldwide. Joining is free.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn--line" href="{{REWARDS_URL}}" target="_blank" rel="noopener">bestwesternrewards.com<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="link" href="{{BRAND_URL}}" target="_blank" rel="noopener">bestwestern.com<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="book-title">
+  <div class="wrap closing__inner">
+    <div>
+      <h2 class="h-section" id="book-title">Plan your stay</h2>
+      <p>Rates and availability are shown on bestwestern.com, Best Western's official booking site.</p>
     </div>
     <div class="btn-row">
       <a class="btn btn--primary" href="{{BOOK_URL}}" target="_blank" rel="noopener">Book Now<span class="visually-hidden"> on bestwestern.com (opens in a new tab)</span></a>

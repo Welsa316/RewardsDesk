@@ -2,7 +2,7 @@
 <section class="page-head" aria-labelledby="page-title">
   <div class="wrap">
     <p class="breadcrumb"><a href="/">Home</a> / Rooms &amp; Accommodations</p>
-    <h1 class="h-display" id="page-title">Rooms &amp; Accommodations</h1>
+    <h1 class="h-page" id="page-title" data-split>Rooms &amp; Accommodations</h1>
     <p class="lede">Every room has a microwave, a refrigerator and complimentary Wi-Fi. For current rates and availability, book on bestwestern.com.</p>
     <div class="btn-row">
       <a class="btn btn--primary" href="{{BOOK_URL}}" target="_blank" rel="noopener">Check rates and availability<span class="visually-hidden"> on bestwestern.com (opens in a new tab)</span></a>
@@ -17,7 +17,6 @@
       <p class="photo__label"><strong>Property photo pending</strong>King room</p>
     </div>
     <div>
-      <p class="eyebrow">One king bed</p>
       <h2 class="h-section" id="king-title">King Room</h2>
       <p class="lede">A king bed and room to settle in, for one night or a longer stay.</p>
       <ul class="band-list">
@@ -36,7 +35,6 @@
       <p class="photo__label"><strong>Property photo pending</strong>Two queen room</p>
     </div>
     <div>
-      <p class="eyebrow">Two queen beds</p>
       <h2 class="h-section" id="queen-title">Two Queen Room</h2>
       <p class="lede">Two queen beds for families, friends or colleagues sharing a room.</p>
       <ul class="band-list">
@@ -52,17 +50,16 @@
 <section class="section" aria-labelledby="access-title">
   <div class="wrap split">
     <div>
-      <p class="eyebrow">Accessibility</p>
       <h2 class="h-section" id="access-title">Accessible rooms</h2>
       <p class="lede">For details of accessible rooms and features, call the hotel before you book. We will help you choose the right room.</p>
       <a class="btn btn--line" href="tel:{{PHONE_TEL}}">Call {{PHONE_DISPLAY}}</a>
     </div>
     <div>
       <h2 class="h-section" style="font-size: var(--step-2)">In every room</h2>
-      <ul class="amenity-list" style="grid-template-columns: minmax(0, 1fr)">
-        <li><span class="num">01</span><div><h3>Microwave</h3><p>For heating up meals and snacks.</p></div></li>
-        <li><span class="num">02</span><div><h3>Refrigerator</h3><p>Keep drinks and groceries cold during your stay.</p></div></li>
-        <li><span class="num">03</span><div><h3>Complimentary Wi-Fi</h3><p>Included with every stay.</p></div></li>
+      <ul class="included included--2" style="grid-template-columns: minmax(0, 1fr)">
+        <li><span class="included__name">Microwave</span><span class="included__note">For heating up meals and snacks.</span></li>
+        <li><span class="included__name">Refrigerator</span><span class="included__note">Keep drinks and groceries cold during your stay.</span></li>
+        <li><span class="included__name">Complimentary Wi-Fi</span><span class="included__note">Included with every stay.</span></li>
       </ul>
     </div>
   </div>

@@ -38,7 +38,7 @@ on every response, and `robots.txt` disallows crawling.
 ## Deliberately not included
 
 No reservation engine, rates, availability or payments. No backend, and the
-forms don't submit. No analytics, tags, cookies or third-party embeds. No SSOB
+forms don't submit. No analytics, tags, cookies or third-party embeds (web fonts load from Google Fonts). No SSOB
 code. Book Now links go straight to the property's page on bestwestern.com.
 When BWH supplies the SSOB code and link format, change `BOOK_URL` in
 `build.mjs`.

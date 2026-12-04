@@ -30,11 +30,11 @@
         <td>Navigation typeface approved under the Digital Brand Guidelines</td>
         <td>Navigation font set by one variable (<code>--font-nav</code>) so the approved face can be dropped in</td>
         <td><span class="status status--pending">Pending BWH input</span></td>
-        <td><strong>Placeholder:</strong> the navigation currently uses the device's system sans-serif. The approved font files and specifications are needed.</td>
+        <td><strong>Placeholder:</strong> the navigation currently uses Inter, the typeface in the property's existing materials. It is not an approved Best Western face. The approved font files and specifications are needed.</td>
       </tr>
       <tr>
         <td>Typography outside the navigation may be determined independently</td>
-        <td>Body and headings use their own variable (<code>--font-body</code>)</td>
+        <td>Body text in Inter and headings in IBM Plex Serif, each set by its own variable (<code>--font-body</code>, <code>--font-display</code>)</td>
         <td><span class="status status--met">Met in prototype</span></td>
         <td>Kept separate from the navigation font so the approved navigation face does not have to carry the whole site.</td>
       </tr>
@@ -105,7 +105,7 @@
       <tr><td>Real property photography; temporary imagery identified</td><td>No photography is used yet. Every image position is labelled "Property photo pending".</td><td><span class="status status--pending">Pending property photography</span></td></tr>
       <tr><td>Room categories subject to verification</td><td>King Room and Two Queen Room are shown; see Items for confirmation.</td><td><span class="status status--partial">Partly met: needs confirmation</span></td></tr>
       <tr><td>Color palette</td><td>Uses the property's existing maroon, ink and warm-neutral palette rather than Best Western Plus brand colors. Page 18, as summarized, sets no color rule. The property brief asked for brand-aligned tones subject to official specifications, so this is listed for confirmation.</td><td><span class="status status--partial">Partly met: needs confirmation</span></td></tr>
-      <tr><td>No analytics or tags in the prototype</td><td>None installed. No cookies set; no third-party requests.</td><td><span class="status status--met">Met in prototype</span></td></tr>
+      <tr><td>No analytics or tags in the prototype</td><td>None installed. No cookies are set. The only third-party request is for the Inter and IBM Plex Serif web fonts from Google Fonts.</td><td><span class="status status--met">Met in prototype</span></td></tr>
     </tbody>
   </table>
 </div>
@@ -115,6 +115,7 @@
   <li>Skip link, visible focus outlines, landmark regions and one H1 per page</li>
   <li>Text and button colors chosen for WCAG 2.1 AA contrast; to be rechecked if the palette changes after review</li>
   <li>Form fields have visible labels, and errors are announced and move focus to the first problem</li>
-  <li>Tap targets at least 44px on mobile; no hover-only controls; reduced-motion respected</li>
+  <li>Tap targets at least 44px on mobile; no hover-only controls</li>
+  <li>Motion is limited to short entrance and scroll reveals. With reduced motion turned on, pages render fully composed with no animation, and no content depends on an animation finishing.</li>
   <li>Links that open a new tab say so to screen readers</li>
 </ul>
