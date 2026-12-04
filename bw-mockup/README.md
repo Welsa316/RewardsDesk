@@ -43,16 +43,15 @@ code. Book Now links go straight to the property's page on bestwestern.com.
 When BWH supplies the SSOB code and link format, change `BOOK_URL` in
 `build.mjs`.
 
-## Handoff PDF for BWH
+## Screenshots
 
-`handoff/make-handoff.cjs` captures desktop and mobile screenshots of every
-page from the running preview, then writes
-`handoff/BWP-19119-Website-Design-Submission.pdf`, a cover summary followed by
-the screenshots. Generated files are not committed.
+`handoff/screenshots.cjs` captures full-page screenshots of every page from
+the running preview into `handoff/screenshots/` (`desktop/`, `mobile/` and
+`review-pages/`). The images are not committed.
 
 ```bash
-npm run preview   # in one terminal
-PROTOTYPE_URL=https://your-deployment.vercel.app node handoff/make-handoff.cjs
+npm run preview                  # in one terminal
+node handoff/screenshots.cjs     # in another
 ```
 
 It needs `playwright-core` and a local Chrome. If `playwright-core` isn't
